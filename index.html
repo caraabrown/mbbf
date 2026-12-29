@@ -1,0 +1,988 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Better Body Fitness Inc. — Washington, D.C. Fitness Training &amp; Management</title>
+  <meta
+    name="description"
+    content="Better Body Fitness Inc. has served the metropolitan Washington, D.C. area for over 25 years specializing in personal training, group sessions, health fair events, and facility management."
+  />
+  <meta name="theme-color" content="#000000" />
+  <link rel="icon" type="image/png" href="./assets/enhanced/logo.png" />
+
+  <!-- Typography: Montserrat (Display Headings) & Inter (Body, UI, Labels) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Montserrat:wght@600;700;800;900&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="./css/styles.css" />
+</head>
+<body>
+  <!-- Subtle Matte Film Grain -->
+  <div class="grain-overlay" aria-hidden="true"></div>
+
+  <!-- Top Scroll Telemetry Progress Bar -->
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+  <!-- =====================================================================
+       NAVIGATION
+       ===================================================================== -->
+  <header class="site-header" id="siteHeader">
+    <div class="container nav-inner">
+      <a href="#hero" class="brand-mark" aria-label="Better Body Fitness Inc. — Home">
+        <img
+          src="./assets/enhanced/logo.png"
+          alt="Better Body Fitness Inc. Logo"
+          class="brand-logo-img"
+          width="42"
+          height="42"
+        />
+        <div class="brand-name">
+          Better Body Fitness
+          <span>Inc. &middot; DC Metro</span>
+        </div>
+      </a>
+
+      <nav aria-label="Primary Navigation">
+        <ul class="nav-links">
+          <li><a href="#about" class="nav-link">About</a></li>
+          <li><a href="#methodology" class="nav-link">Methodology</a></li>
+          <li><a href="#why-us" class="nav-link">Why Us</a></li>
+          <li><a href="#stories" class="nav-link">Stories</a></li>
+          <li><a href="#team" class="nav-link">Team</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="#contact" class="btn btn-primary btn-sm">
+          Contact Us
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="square" aria-hidden="true">
+            <path d="M5 12h14M13 6l6 6-6 6" />
+          </svg>
+        </a>
+        <button
+          class="nav-toggle"
+          id="navToggle"
+          type="button"
+          aria-expanded="false"
+          aria-controls="mobileMenu"
+          aria-label="Toggle navigation menu"
+        >
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Navigation Drawer -->
+  <div class="mobile-menu" id="mobileMenu" aria-hidden="true">
+    <ul>
+      <li><a href="#about">About <span>01</span></a></li>
+      <li><a href="#methodology">Methodology <span>02</span></a></li>
+      <li><a href="#why-us">Why Choose Us <span>03</span></a></li>
+      <li><a href="#stories">Client Stories <span>04</span></a></li>
+      <li><a href="#team">Meet The Team <span>05</span></a></li>
+    </ul>
+    <div>
+      <div class="mobile-contact-row">
+        <a href="mailto:info@mybetterbodyfitness.com">info@mybetterbodyfitness.com</a>
+        <a href="tel:+13013570054">301.357.0054</a>
+      </div>
+      <a href="#contact" class="btn btn-primary" style="width: 100%; justify-content: center;">
+        Contact Us to Learn More
+      </a>
+    </div>
+  </div>
+
+  <main>
+    <!-- ===================================================================
+         HERO SECTION
+         =================================================================== -->
+    <section class="hero" id="hero" aria-label="Hero">
+      <div class="hero-media" aria-hidden="true">
+        <img
+          id="heroParallaxImg"
+          src="./assets/enhanced/hero-athlete.jpg"
+          alt="Focused athlete holding a dumbbell in dark obsidian lighting"
+          fetchpriority="high"
+        />
+      </div>
+      <div class="hero-scrim" aria-hidden="true"></div>
+      <div class="hero-grid-lines" aria-hidden="true"></div>
+
+      <div class="container hero-content">
+        <div class="hero-eyebrow reveal is-visible">
+          <span class="status-dot" aria-hidden="true"></span>
+          Metropolitan Washington, D.C. &middot; 25+ Years
+        </div>
+
+        <h1 class="hero-title reveal is-visible reveal-delay-1">
+          Better<br />
+          Body<br />
+          Fitness<span class="accent-dot">.</span>
+        </h1>
+
+        <p class="hero-tagline reveal is-visible reveal-delay-2">
+          <span>Look Better.</span>
+          <span class="sep" aria-hidden="true"></span>
+          <span>Feel Better.</span>
+          <span class="sep" aria-hidden="true"></span>
+          <span>Perform Better.</span>
+        </p>
+
+        <p class="hero-description reveal is-visible reveal-delay-2">
+          Specializing in training, instructing, and facility management—delivering
+          safe, effective, customized fitness programs for organizations and individuals
+          across the Washington, D.C. area.
+        </p>
+
+        <div class="hero-ctas reveal is-visible reveal-delay-3">
+          <a href="#contact" class="btn btn-primary">
+            Contact Us to Learn More
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="square" aria-hidden="true">
+              <path d="M5 12h14M13 6l6 6-6 6" />
+            </svg>
+          </a>
+          <a href="#methodology" class="btn btn-ghost">Our Methodology</a>
+        </div>
+      </div>
+
+      <!-- Key Metrics Strip -->
+      <div class="hero-footer-strip">
+        <div class="container hero-strip-inner">
+          <div class="strip-item strip-item--stat">
+            <span class="strip-stat-num tabular" data-count-target="25" data-count-prefix="+">+25</span>
+            <div class="strip-stat-text">
+              <span class="strip-value">Years of Experience</span>
+              <span class="strip-meta">Serving D.C. Metro</span>
+            </div>
+          </div>
+          <div class="strip-item strip-item--stat">
+            <span class="strip-stat-num tabular" data-count-target="100" data-count-prefix="+">+100</span>
+            <div class="strip-stat-text">
+              <span class="strip-value">Healthy Clients</span>
+              <span class="strip-meta">Organizations &amp; Individuals</span>
+            </div>
+          </div>
+          <div class="strip-item strip-item--stat">
+            <span class="strip-stat-num strip-stat-num--shimmer">Countless</span>
+            <div class="strip-stat-text">
+              <span class="strip-value">Lives Changed</span>
+              <span class="strip-meta">Mind &amp; Body Wellness</span>
+            </div>
+          </div>
+          <a href="#about" class="scroll-cue" aria-label="Scroll to mission and about section">
+            <span>Scroll</span>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <path d="M12 5v14M6 13l6 6 6-6" />
+            </svg>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         01 — ABOUT & MISSION (Incorporates Enhanced image-2.jpg & Logo)
+         =================================================================== -->
+    <section class="section section--alt" id="about" aria-labelledby="aboutHeading">
+      <div class="container about-grid">
+        <div class="about-body reveal">
+          <div>
+            <div class="section-label">01 — Our Mission</div>
+            <h2 class="section-heading" id="aboutHeading">
+              Serving the Washington, D.C. area for over 25 years.
+            </h2>
+          </div>
+
+          <p>
+            Better Body Fitness Inc. has served the metropolitan Washington, D.C. area in the
+            fitness industry for over 25 years specializing in training, instructing, and
+            management. Our mission is to ensure a safe and effective fitness model that
+            gratifies and stimulates the mind and body of the entire community.
+          </p>
+
+          <p>
+            Our services are highly recommended because of our quality and expertise in the
+            fitness industry. Better Body Fitness Inc. has secured and maintained a diverse
+            clientele, providing services to health care organizations, law firms, senior
+            communities, and aspiring athletes. In response to a varied client base, the
+            Better Body Fitness program customizes sessions to meet the individual.
+          </p>
+
+          <div class="client-sectors" aria-label="Client sectors served">
+            <span class="sector-pill">Health Care Organizations</span>
+            <span class="sector-pill">Law Firms</span>
+            <span class="sector-pill">Senior Communities</span>
+            <span class="sector-pill">Aspiring Athletes</span>
+          </div>
+        </div>
+
+        <div class="about-media-wrap reveal reveal-delay-1">
+          <div class="media-card media-card--landscape instrument-frame">
+            <img
+              src="./assets/enhanced/image-2.jpg"
+              alt="Two fitness clients giving each other a high-five during plank partner training"
+              loading="lazy"
+            />
+            <div class="media-hud tabular">
+              <span>Community &amp; Group Energy</span>
+              <strong>Customized Sessions</strong>
+            </div>
+          </div>
+
+          <div class="brand-callout">
+            <img
+              src="./assets/enhanced/logo.png"
+              alt="Better Body Fitness Inc. emblem"
+              width="48"
+              height="48"
+              loading="lazy"
+            />
+            <div>
+              <strong>Better Body Fitness Inc.</strong>
+              <span>Quality training, instructing, and management built around the individual.</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         02 — METHODOLOGY, HEALTH FAIR EVENTS & FACILITY MANAGEMENT
+         (Incorporates Enhanced image-1.jpg, image-5.jpg, image-3.jpg)
+         =================================================================== -->
+    <section class="section section--canvas" id="methodology" aria-labelledby="methodologyHeading">
+      <div class="container">
+        <div class="section-header section-header--split reveal">
+          <div>
+            <div class="section-label">02 — What We Deliver</div>
+            <h2 class="section-heading" id="methodologyHeading">
+              Methodology, events &amp; facility management.
+            </h2>
+          </div>
+          <p class="section-lead">
+            From one-on-one coaching and corporate health fairs to complete on-site
+            fitness facility operations—every offering is built for lasting results.
+          </p>
+        </div>
+
+        <div class="services-grid">
+          <!-- Card 01: Our Fitness Methodology (Enhanced image-1.jpg — Brent Plank) -->
+          <article class="service-card instrument-frame reveal">
+            <div class="service-media">
+              <span class="service-badge tabular">01 // Methodology</span>
+              <img
+                src="./assets/enhanced/image-1.jpg"
+                alt="Trainer Brent Wilkerson demonstrating proper forearm plank form"
+                loading="lazy"
+              />
+            </div>
+            <div class="service-body">
+              <h3 class="service-title">Our Fitness Methodology</h3>
+              <p class="service-copy">
+                The Better Body Fitness methodology uses an individual assessment to determine
+                one&rsquo;s fitness level and then tailors the program to meet individual needs.
+                This model progressively stimulates beginner clients toward better health and
+                elevates more experienced clients to the next level of performance. One-hour
+                personal training sessions or group sessions are scheduled weekly based on
+                clients&rsquo; availability and location preference.
+              </p>
+              <div class="service-footer-tags">
+                <span class="tag-mini">1-Hour Sessions</span>
+                <span class="tag-mini">Personal &amp; Group</span>
+                <span class="tag-mini">Flexible Location</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Card 02: Health Fair Events (Enhanced image-5.jpg — Trainer & Client High Five) -->
+          <article class="service-card instrument-frame reveal reveal-delay-1">
+            <div class="service-media">
+              <span class="service-badge tabular">02 // Corporate Wellness</span>
+              <img
+                src="./assets/enhanced/image-5.jpg"
+                alt="Coach and client smiling and high-fiving during an energizing cycling session"
+                loading="lazy"
+              />
+            </div>
+            <div class="service-body">
+              <h3 class="service-title">Health Fair Events</h3>
+              <p class="service-copy">
+                Introducing a healthy, sustainable life to your employees. A variety of
+                nutritional and health lifestyle coaches will set up booths to provide
+                education and interactive information about ways to cultivate a healthier
+                lifestyle.
+              </p>
+              <div class="service-footer-tags">
+                <span class="tag-mini">Nutrition Coaches</span>
+                <span class="tag-mini">Interactive Booths</span>
+                <span class="tag-mini">Employee Wellness</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Card 03: Facility Management (Enhanced image-3.jpg — Raymond Pushup/Plank) -->
+          <article class="service-card instrument-frame reveal reveal-delay-2">
+            <div class="service-media">
+              <span class="service-badge tabular">03 // Operations</span>
+              <img
+                src="./assets/enhanced/image-3.jpg"
+                alt="CEO Raymond A. Wilkerson Jr. coaching a core plank stability exercise"
+                loading="lazy"
+              />
+            </div>
+            <div class="service-body">
+              <h3 class="service-title">Facility Management</h3>
+              <p class="service-copy">
+                Better Body Fitness&rsquo; facility management offering allows employers the
+                benefit of having certified professionals operating their fitness facilities.
+                Incorporating exercise in one&rsquo;s daily life can significantly improve
+                overall health, wellbeing, and quality of life. Studies show that people are
+                more likely to start and continue a fitness program when they have access to
+                fitness professionals. Providing on-site fitness is a marketable perk
+                employers may offer employees to improve productivity by maximizing time
+                management and improving health. Exercise programs are one component of
+                improved heart and lung condition, increased muscular strength, enhanced
+                endurance, better weight management, disease prevention, and improved sleep
+                patterns.
+              </p>
+              <div class="service-footer-tags">
+                <span class="tag-mini">Certified Staff</span>
+                <span class="tag-mini">On-Site Perk</span>
+                <span class="tag-mini">Health &amp; Productivity</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         03 — INTERACTIVE INDIVIDUAL ASSESSMENT RADAR
+         =================================================================== -->
+    <section class="section section--alt" id="evaluation" aria-labelledby="evalHeading">
+      <div class="container">
+        <div class="section-header section-header--split reveal">
+          <div>
+            <div class="section-label">03 — Individual Assessment</div>
+            <h2 class="section-heading" id="evalHeading">
+              Tailored to meet you where you are.
+            </h2>
+          </div>
+          <p class="section-lead">
+            Every program begins by determining your fitness level—progressively guiding
+            beginners toward better health and elevating experienced athletes to their next tier.
+          </p>
+        </div>
+
+        <div class="eval-grid">
+          <div class="eval-steps reveal" role="tablist" aria-label="Assessment stages">
+            <button class="eval-step is-active" type="button" role="tab" aria-selected="true" data-stage="0">
+              <span class="eval-step-num tabular">01</span>
+              <div>
+                <div class="eval-step-title">One-on-One Fitness Level Evaluation</div>
+                <p class="eval-step-desc">
+                  Determine baseline strength, mobility, endurance, and postural alignment
+                  before assigning a single exercise.
+                </p>
+              </div>
+              <span class="eval-step-arrow" aria-hidden="true">&rarr;</span>
+            </button>
+
+            <button class="eval-step" type="button" role="tab" aria-selected="false" data-stage="1">
+              <span class="eval-step-num tabular">02</span>
+              <div>
+                <div class="eval-step-title">Tailored Program Architecture</div>
+                <p class="eval-step-desc">
+                  Customize progressive workouts to fit individual needs, personal goals,
+                  and health history.
+                </p>
+              </div>
+              <span class="eval-step-arrow" aria-hidden="true">&rarr;</span>
+            </button>
+
+            <button class="eval-step" type="button" role="tab" aria-selected="false" data-stage="2">
+              <span class="eval-step-num tabular">03</span>
+              <div>
+                <div class="eval-step-title">Ensuring Proper Techniques</div>
+                <p class="eval-step-desc">
+                  Prioritize safe form, injury prevention, and exercise physiology—even
+                  within physician or physical therapist parameters.
+                </p>
+              </div>
+              <span class="eval-step-arrow" aria-hidden="true">&rarr;</span>
+            </button>
+
+            <button class="eval-step" type="button" role="tab" aria-selected="false" data-stage="3">
+              <span class="eval-step-num tabular">04</span>
+              <div>
+                <div class="eval-step-title">Personal, Group &amp; Virtual Scheduling</div>
+                <p class="eval-step-desc">
+                  Weekly one-hour sessions arranged around your schedule, preferred location,
+                  or travel via virtual coaching.
+                </p>
+              </div>
+              <span class="eval-step-arrow" aria-hidden="true">&rarr;</span>
+            </button>
+          </div>
+
+          <div class="radar-panel instrument-frame reveal reveal-delay-1">
+            <div class="radar-top">
+              <span class="radar-top-title tabular" id="radarStageTitle">Assessment // Stage 01</span>
+              <span class="radar-badge" id="radarStageBadge">Baseline Screen</span>
+            </div>
+
+            <div class="radar-svg-wrap">
+              <svg class="radar-svg" viewBox="0 0 340 300" id="radarSvg" aria-label="Illustrative five-axis fitness profile radar chart">
+                <polygon class="radar-ring" points="170,40 274.6,116 234.6,239 105.4,239 65.4,116" />
+                <polygon class="radar-ring" points="170,67.5 248.5,124.5 218.5,216.8 121.5,216.8 91.5,124.5" />
+                <polygon class="radar-ring" points="170,95 222.3,133 202.3,194.5 137.7,194.5 117.7,133" />
+                <polygon class="radar-ring" points="170,122.5 196.2,141.5 186.2,172.3 153.8,172.3 143.8,141.5" />
+
+                <line class="radar-spoke" x1="170" y1="150" x2="170" y2="40" />
+                <line class="radar-spoke" x1="170" y1="150" x2="274.6" y2="116" />
+                <line class="radar-spoke" x1="170" y1="150" x2="234.6" y2="239" />
+                <line class="radar-spoke" x1="170" y1="150" x2="105.4" y2="239" />
+                <line class="radar-spoke" x1="170" y1="150" x2="65.4" y2="116" />
+
+                <polygon class="radar-poly-baseline" id="radarBaseline" points="170,95 228,131 206,200 135,198 118,133" />
+                <polygon class="radar-poly-target" id="radarTarget" points="170,51 259,121 224,225 114,227 81,121" />
+
+                <text class="radar-label-text" x="170" y="24" text-anchor="middle">Mobility</text>
+                <text class="radar-label-text" x="288" y="114" text-anchor="start">Strength</text>
+                <text class="radar-label-text" x="242" y="260" text-anchor="start">Endurance</text>
+                <text class="radar-label-text" x="98" y="260" text-anchor="end">Stability</text>
+                <text class="radar-label-text" x="52" y="114" text-anchor="end">Recovery</text>
+              </svg>
+            </div>
+
+            <p class="radar-summary" id="radarSummary">
+              Stage 01 evaluates current fitness level, joint mobility, and posture so your
+              sessions stimulate progress safely from day one.
+            </p>
+
+            <div class="radar-footer">
+              <div class="radar-legend">
+                <span class="legend-chip"><i style="background:#5D82A6"></i>Current Baseline</span>
+                <span class="legend-chip"><i style="background:#F2A649"></i>Progressive Target</span>
+              </div>
+              <span class="tabular" style="font-size:0.72rem; color:#D3D7DC; font-weight:600;">1-Hour Weekly Sessions</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         04 — TAKE YOUR FITNESS TO THE NEXT STEP / WHY CHOOSE US
+         (Incorporates Enhanced image-6.png Transparent Cutout on Pure Black)
+         =================================================================== -->
+    <section class="section why-section" id="why-us" aria-labelledby="whyHeading">
+      <div class="container why-grid">
+        <div class="why-visual reveal">
+          <div class="why-visual-ring" aria-hidden="true"></div>
+          <img
+            src="./assets/enhanced/image-6.png"
+            alt="Smiling athletic woman with workout towel resting across her shoulders"
+            class="why-cutout-img"
+            loading="lazy"
+          />
+        </div>
+
+        <div class="reveal reveal-delay-1">
+          <div class="section-label">Take your fitness to the next step</div>
+          <h2 class="section-heading" id="whyHeading">Why Choose Us</h2>
+
+          <ul class="why-list">
+            <li class="why-item">
+              <span class="why-item-num tabular">01</span>
+              <span class="why-item-text">One-on-one evaluation of fitness level</span>
+            </li>
+            <li class="why-item">
+              <span class="why-item-num tabular">02</span>
+              <span class="why-item-text">Tailored program to meet individual needs</span>
+            </li>
+            <li class="why-item">
+              <span class="why-item-num tabular">03</span>
+              <span class="why-item-text">Ensuring proper techniques</span>
+            </li>
+            <li class="why-item">
+              <span class="why-item-num tabular">04</span>
+              <span class="why-item-text">Personal training sessions or group sessions</span>
+            </li>
+            <li class="why-item">
+              <span class="why-item-num tabular">05</span>
+              <span class="why-item-text">Virtual training for convenience, safety, out-of-town, and traveling clients</span>
+            </li>
+            <li class="why-item">
+              <span class="why-item-num tabular">06</span>
+              <span class="why-item-text">Decades of experience</span>
+            </li>
+          </ul>
+
+          <a href="#contact" class="btn btn-primary">
+            Start Your Evaluation
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="square" aria-hidden="true">
+              <path d="M5 12h14M13 6l6 6-6 6" />
+            </svg>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         05 — CLIENT SUCCESS STORIES
+         =================================================================== -->
+    <section class="section section--alt" id="stories" aria-labelledby="storiesHeading">
+      <div class="container">
+        <div class="section-header section-header--split reveal">
+          <div>
+            <div class="section-label">04 — Testimonials</div>
+            <h2 class="section-heading" id="storiesHeading">Client Success Stories</h2>
+          </div>
+          <p class="section-lead">
+            Long-term client relationships built on expert guidance, safe progression,
+            and genuine encouragement.
+          </p>
+        </div>
+
+        <div class="stories-grid">
+          <article class="story-card instrument-frame reveal">
+            <div>
+              <div class="story-quote-mark" aria-hidden="true">&ldquo;</div>
+              <p class="story-text">
+                I have been a client of Better Body Fitness for over 10 years. Raymond and his
+                staff are wonderful trainers. I do not like to work out. Despite this I realize
+                that I need to. Having a good trainer to work with me and to push me in the
+                right direction motivates me to achieve my fitness goals. The staff of Better
+                Body Fitness does this with expert advice and direction, a pleasant disposition,
+                and encouraging words. During my time as a client I have had surgeries and
+                injuries that I thought would impact my ability to work out. However,
+                Raymond&rsquo;s knowledge as an exercise physiologist has enabled him to work
+                with me, within the parameters of limitations set by my physician and physical
+                therapists, to supplement my rehabilitation and to keep me on track. When it
+                comes to fitness, Better Body Fitness is able to meet you where you are to help
+                get you where you want to be.
+              </p>
+            </div>
+            <div class="story-author">
+              <strong>Dechane</strong>
+              <span>10+ Year Client</span>
+            </div>
+          </article>
+
+          <article class="story-card instrument-frame reveal reveal-delay-1">
+            <div>
+              <div class="story-quote-mark" aria-hidden="true">&ldquo;</div>
+              <p class="story-text">
+                Thanks to Raymond, I am now in the best shape of my life. I began as an
+                over-worked and stressed mother of two who never worked out regularly. Raymond
+                met me where I was, taught me the basics&hellip; then the intermediate&hellip;
+                then the advanced. He nicely but firmly led me to where I am today, which is
+                fit, strong, and healthy. I look great and feel great. I don&rsquo;t know how
+                he did it, but to him it was easy. I will be forever grateful&hellip; but will
+                never let him retire!
+              </p>
+            </div>
+            <div class="story-author">
+              <strong>Lisa</strong>
+              <span>Personal Training</span>
+            </div>
+          </article>
+
+          <article class="story-card instrument-frame reveal reveal-delay-2">
+            <div>
+              <div class="story-quote-mark" aria-hidden="true">&ldquo;</div>
+              <p class="story-text">
+                Now that I&rsquo;m in my 50s I find that fitness is critical to my ability to
+                keep enjoying the outdoor activities that I&rsquo;ve always loved. Injury
+                avoidance is key. Raymond has been great in setting up workouts that help me
+                efficiently boost my strength, flexibility, and endurance. As importantly, he
+                ensures I use the proper form and weight so that I push myself without hurting
+                myself.
+              </p>
+            </div>
+            <div class="story-author">
+              <strong>Bill</strong>
+              <span>Strength &amp; Longevity</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         06 — WHO ARE WE / MEET THE TEAM (Clickable Carousel)
+         =================================================================== -->
+    <section class="section section--canvas" id="team" aria-labelledby="teamHeading">
+      <div class="container">
+        <div class="section-header section-header--split reveal">
+          <div>
+            <div class="section-label">05 — Who Are We</div>
+            <h2 class="section-heading" id="teamHeading">Meet The Team</h2>
+          </div>
+          <div class="carousel-controls-top" aria-label="Team carousel navigation">
+            <button type="button" class="carousel-tab is-active" data-team-goto="0" aria-pressed="true">
+              <span class="tabular">01</span> Raymond A. Wilkerson Jr.
+            </button>
+            <button type="button" class="carousel-tab" data-team-goto="1" aria-pressed="false">
+              <span class="tabular">02</span> Brent Wilkerson
+            </button>
+          </div>
+        </div>
+
+        <div class="team-carousel instrument-frame reveal" id="teamCarousel" aria-roledescription="carousel" aria-label="Meet The Team" tabindex="0">
+          <div class="team-carousel-viewport">
+            <div class="team-carousel-track" id="teamCarouselTrack">
+              <!-- Slide 01: Raymond A. Wilkerson Jr. -->
+              <article class="team-slide" aria-label="Slide 1 of 2">
+                <div class="team-slide-media">
+                  <img
+                    src="./assets/enhanced/raymond-portrait.jpg"
+                    alt="Portrait of Raymond A. Wilkerson Jr., CEO and Trainer at Better Body Fitness Inc."
+                    loading="lazy"
+                  />
+                  <span class="team-slide-index tabular">01 / 02</span>
+                </div>
+                <div class="team-slide-body">
+                  <div class="team-role">CEO and Trainer</div>
+                  <h3 class="team-name">Raymond A. Wilkerson Jr.</h3>
+                  <p class="team-bio">
+                    Raymond is the CEO and lead Exercise Physiologist of Better Body Fitness Inc.,
+                    which provides personal training as well as group exercise sessions.
+                    Raymond&rsquo;s personal training methodology uses an individual assessment to
+                    determine one&rsquo;s fitness level and then caters the program to meet
+                    individual needs. The group exercise sessions are based on a collection of
+                    motivating, strengthening, and conditioning exercises which are tailored for a
+                    group setting while allowing individuals to meet their personal fitness goals.
+                    Through his company, Raymond teaches individuals how to maximize their fitness
+                    successes while improving their overall wellbeing. The Better Body Fitness
+                    program developed by Raymond progressively stimulates beginner clients toward
+                    better health and elevates more experienced clients to the next level of
+                    performance.
+                  </p>
+                  <p class="team-bio">
+                    As a loving father and husband, Raymond makes family a priority. When Raymond
+                    is not working to improve his clients&rsquo; lives or enjoying his family, he
+                    can be found on the golf course striving to improve his golf game. Raymond is a
+                    certified personal trainer and a member of the American College of Sports
+                    Medicine. He holds a BS in Therapeutic Recreation and an MS in Exercise
+                    Physiology with over 25 years of experience in the fitness industry.
+                  </p>
+                  <div class="credential-row">
+                    <span class="credential-chip">MS Exercise Physiology</span>
+                    <span class="credential-chip">BS Therapeutic Recreation</span>
+                    <span class="credential-chip">ACSM Member</span>
+                    <span class="credential-chip">25+ Years</span>
+                  </div>
+                </div>
+              </article>
+
+              <!-- Slide 02: Brent Wilkerson -->
+              <article class="team-slide" aria-label="Slide 2 of 2">
+                <div class="team-slide-media">
+                  <img
+                    src="./assets/enhanced/brent-portrait.jpg"
+                    alt="Portrait of Brent Wilkerson, Certified Personal Trainer at Better Body Fitness Inc."
+                    loading="lazy"
+                  />
+                  <span class="team-slide-index tabular">02 / 02</span>
+                </div>
+                <div class="team-slide-body">
+                  <div class="team-role">Trainer</div>
+                  <h3 class="team-name">Brent Wilkerson</h3>
+                  <p class="team-bio">
+                    Brent is a certified personal trainer through the National Academy of
+                    Sports Medicine (NASM). Brent&rsquo;s passion for fitness came from loving the aspect
+                    of preparing the mind and body through vigorous training programs to make the
+                    body perform at the highest level.
+                  </p>
+                  <div class="credential-row">
+                    <span class="credential-chip">Certified Personal Trainer</span>
+                    <span class="credential-chip">National Academy of Sports Medicine</span>
+                    <span class="credential-chip">Mind &amp; Body Performance</span>
+                  </div>
+                </div>
+              </article>
+            </div>
+          </div>
+
+          <div class="team-carousel-nav">
+            <button type="button" class="carousel-arrow" id="teamPrevBtn" aria-label="Previous team member">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="square" aria-hidden="true">
+                <path d="M19 12H5M11 18l-6-6 6-6" />
+              </svg>
+            </button>
+
+            <div class="carousel-dots" role="tablist" aria-label="Choose team member">
+              <button type="button" class="carousel-dot is-active" role="tab" aria-selected="true" aria-label="Raymond A. Wilkerson Jr." data-team-goto="0"></button>
+              <button type="button" class="carousel-dot" role="tab" aria-selected="false" aria-label="Brent Wilkerson" data-team-goto="1"></button>
+            </div>
+
+            <div class="carousel-counter tabular" id="teamCounter">01 / 02</div>
+
+            <button type="button" class="carousel-arrow" id="teamNextBtn" aria-label="Next team member">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="square" aria-hidden="true">
+                <path d="M5 12h14M13 6l6 6-6 6" />
+              </svg>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         07 — READY TO LEVEL UP / CONTACT US
+         =================================================================== -->
+    <section class="section section--alt" id="contact" aria-labelledby="contactHeading">
+      <div class="container contact-layout">
+        <div class="contact-aside reveal">
+          <div>
+            <div class="section-label">06 — Get Started</div>
+            <h2 class="section-heading" id="contactHeading">
+              Ready to level up your body with us
+            </h2>
+            <p class="section-lead">
+              Contact us to learn more about personal training, group sessions, virtual
+              coaching, health fair events, or corporate facility management.
+            </p>
+          </div>
+
+          <div class="contact-methods">
+            <a href="mailto:info@mybetterbodyfitness.com" class="contact-method">
+              <div class="contact-icon" aria-hidden="true">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <rect x="2" y="4" width="20" height="16" rx="1" />
+                  <path d="M22 6l-10 7L2 6" />
+                </svg>
+              </div>
+              <div>
+                <small>Email</small>
+                <span class="contact-method-value">info@mybetterbodyfitness.com</span>
+              </div>
+            </a>
+
+            <a href="tel:+13013570054" class="contact-method">
+              <div class="contact-icon" aria-hidden="true">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z" />
+                </svg>
+              </div>
+              <div>
+                <small>Phone</small>
+                <span class="contact-method-value tabular">301.357.0054</span>
+              </div>
+            </a>
+
+            <div class="contact-method">
+              <div class="contact-icon" aria-hidden="true">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z" />
+                  <circle cx="12" cy="10" r="3" />
+                </svg>
+              </div>
+              <div>
+                <small>Service Area</small>
+                <span class="contact-method-value">Metropolitan Washington, D.C. Area</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="booking-card instrument-frame reveal reveal-delay-1">
+          <form id="bookingForm" novalidate>
+            <div class="form-step-group">
+              <div class="form-group-label">
+                <span>01 // Interested In</span>
+                <span>Select one</span>
+              </div>
+              <div class="choice-grid" data-choice-group="service">
+                <button type="button" class="choice-chip is-selected" data-value="Personal Training (1-on-1)">
+                  <strong>Personal Training</strong>
+                  <span>1-on-1 evaluation</span>
+                </button>
+                <button type="button" class="choice-chip" data-value="Group / Virtual Training">
+                  <strong>Group &amp; Virtual</strong>
+                  <span>Flexible weekly sessions</span>
+                </button>
+                <button type="button" class="choice-chip" data-value="Corporate / Facility Mgmt">
+                  <strong>Corporate</strong>
+                  <span>Health fairs &amp; facility</span>
+                </button>
+              </div>
+            </div>
+
+            <div class="form-step-group">
+              <div class="form-group-label">
+                <span>02 // Preferred Time Window</span>
+                <span>Local time</span>
+              </div>
+              <div class="slot-grid" data-choice-group="slot">
+                <button type="button" class="slot-chip" data-value="Weekday Early AM">Early AM</button>
+                <button type="button" class="slot-chip is-selected" data-value="Weekday Midday">Midday</button>
+                <button type="button" class="slot-chip" data-value="Weekday Evening">Evening</button>
+                <button type="button" class="slot-chip" data-value="Weekend Morning">Weekend</button>
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="field" id="nameField">
+                <label for="clientName">Full Name *</label>
+                <input type="text" id="clientName" name="name" placeholder="Jordan Taylor" autocomplete="name" required />
+                <span class="field-error" id="nameError" role="alert"></span>
+              </div>
+              <div class="field" id="emailField">
+                <label for="clientEmail">Email Address *</label>
+                <input type="email" id="clientEmail" name="email" placeholder="jordan@example.com" autocomplete="email" required />
+                <span class="field-error" id="emailError" role="alert"></span>
+              </div>
+            </div>
+
+            <div class="field">
+              <label for="clientNotes">Goals or Inquiry Details (Optional)</label>
+              <textarea
+                id="clientNotes"
+                name="notes"
+                rows="3"
+                placeholder="Tell us about your fitness goals, organization, or preferred training location."
+              ></textarea>
+            </div>
+
+            <div class="booking-submit-row">
+              <span class="booking-note">Opens your SMS app pre-filled to send directly to <strong class="tabular">301-357-0054</strong>.</span>
+              <button type="submit" class="btn btn-primary">
+                Send via SMS
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="square" aria-hidden="true">
+                  <path d="M5 12h14M13 6l6 6-6 6" />
+                </svg>
+              </button>
+            </div>
+          </form>
+
+          <div class="booking-receipt" id="bookingReceipt" aria-live="polite">
+            <div class="receipt-banner">
+              <div class="receipt-check" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3">
+                  <path d="M5 12l5 5L20 7" />
+                </svg>
+              </div>
+              <div>
+                <h3>SMS Draft Ready</h3>
+                <p>Ref <strong class="tabular" id="receiptRef">BBF-0000</strong> &middot; To <strong class="tabular">301-357-0054</strong></p>
+              </div>
+            </div>
+
+            <div class="receipt-grid">
+              <div class="receipt-cell">
+                <small>Name</small>
+                <strong id="receiptName">&mdash;</strong>
+              </div>
+              <div class="receipt-cell">
+                <small>Email</small>
+                <strong id="receiptEmail">&mdash;</strong>
+              </div>
+              <div class="receipt-cell">
+                <small>Service</small>
+                <strong id="receiptService">&mdash;</strong>
+              </div>
+              <div class="receipt-cell">
+                <small>Preferred Window</small>
+                <strong id="receiptSlot">&mdash;</strong>
+              </div>
+            </div>
+
+            <div class="sms-preview-box">
+              <small>Pre-Filled Message to 301-357-0054</small>
+              <pre id="smsPreviewText"></pre>
+            </div>
+
+            <div class="receipt-actions">
+              <a href="sms:+13013570054" class="btn btn-primary btn-sm" id="smsSendLink">
+                Open Messages to Send SMS
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="square" aria-hidden="true">
+                  <path d="M5 12h14M13 6l6 6-6 6" />
+                </svg>
+              </a>
+              <button type="button" class="btn btn-ghost btn-sm" id="copySmsBtn">
+                Copy Message
+              </button>
+              <button type="button" class="btn btn-ghost btn-sm" id="resetBookingBtn">
+                Edit / New Inquiry
+              </button>
+            </div>
+
+            <p class="receipt-disclaimer">
+              On mobile and Mac, your Messages app opens pre-filled to 301-357-0054 so you can
+              tap Send. On devices without SMS configured, use <strong>Copy Message</strong> or
+              email <strong>info@mybetterbodyfitness.com</strong>.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- =====================================================================
+       FOOTER
+       ===================================================================== -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <div>
+          <a href="#hero" class="brand-mark" aria-label="Better Body Fitness Inc. — Back to top">
+            <img
+              src="./assets/enhanced/logo.png"
+              alt="Better Body Fitness Inc. Logo"
+              class="brand-logo-img"
+              width="42"
+              height="42"
+              loading="lazy"
+            />
+            <div class="brand-name">
+              Better Body Fitness
+              <span>Inc. &middot; DC Metro</span>
+            </div>
+          </a>
+          <p class="footer-tagline">
+            Serving the metropolitan Washington, D.C. area for over 25 years specializing in
+            training, instructing, and management.
+          </p>
+        </div>
+
+        <div class="footer-col">
+          <h4>Explore</h4>
+          <ul>
+            <li><a href="#about">About &amp; Mission</a></li>
+            <li><a href="#methodology">Methodology &amp; Services</a></li>
+            <li><a href="#why-us">Why Choose Us</a></li>
+            <li><a href="#stories">Client Success Stories</a></li>
+            <li><a href="#team">Meet The Team</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Contact</h4>
+          <ul>
+            <li><a href="mailto:info@mybetterbodyfitness.com">info@mybetterbodyfitness.com</a></li>
+            <li><a href="tel:+13013570054" class="tabular">301.357.0054</a></li>
+            <li><a href="#contact">Metropolitan Washington, D.C.</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>&copy; 2026 Better Body Fitness Inc. All rights reserved.</span>
+        <span>Look Better. Feel Better. Perform Better.</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="./js/main.js" defer></script>
+</body>
+</html>
